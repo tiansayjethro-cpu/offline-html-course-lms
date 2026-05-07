@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-0: #ffffff;
+  --color-surface-1: #f8f9fa;
+  --color-surface-2: #f1f3f5;
+  --color-surface-3: #e9ecef;
+  --color-border-default: #dee2e6;
+  --color-border-subtle: #e9ecef;
+  --color-text-primary: #212529;
+  --color-text-secondary: #495057;
+  --color-text-muted: #868e96;
+  --color-accent: #364fc7;
+  --color-accent-hover: #3b5bdb;
+  --color-accent-subtle: #edf2ff;
+  --color-success: #2b8a3e;
+  --color-warning: #e67700;
+  --color-danger: #c92a2a;
+}
+
+:root {
+  --sidebar-width: 260px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-default) transparent;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark {
+  --color-surface-0: #1a1b1e;
+  --color-surface-1: #212226;
+  --color-surface-2: #2c2e33;
+  --color-surface-3: #373a40;
+  --color-border-default: #373a40;
+  --color-border-subtle: #2c2e33;
+  --color-text-primary: #e9ecef;
+  --color-text-secondary: #ced4da;
+  --color-text-muted: #909296;
+  --color-accent: #5c7cfa;
+  --color-accent-hover: #748ffc;
+  --color-accent-subtle: #1c2541;
+  --color-success: #51cf66;
+  --color-warning: #fcc419;
+  --color-danger: #ff6b6b;
+}
+
+.sepia {
+  --color-surface-0: #f4ecd8;
+  --color-surface-1: #efe6d0;
+  --color-surface-2: #e8ddc5;
+  --color-surface-3: #ddd2b8;
+  --color-border-default: #d1c5a8;
+  --color-border-subtle: #ddd2b8;
+  --color-text-primary: #3e3529;
+  --color-text-secondary: #5c5040;
+  --color-text-muted: #7a6e58;
+  --color-accent: #6b4c2a;
+  --color-accent-hover: #7d5a33;
+  --color-accent-subtle: #e8ddc5;
+  --color-success: #5a7a3a;
+  --color-warning: #a67c00;
+  --color-danger: #a63d3d;
+}
+
+.cm-editor {
+  height: 100%;
+  font-size: 13px;
+}
+
+.cm-editor .cm-scroller {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.2s ease-out;
+}
+
+/* Toast animation */
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(-12px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.animate-toast {
+  animation: toastIn 0.25s ease-out;
+}
