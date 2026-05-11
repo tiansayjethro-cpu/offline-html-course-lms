@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "offline-html-course-lms",
+  "compatibility_date": "2026-05-11",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "offline-html-course-lms"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
